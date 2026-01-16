@@ -1,0 +1,58 @@
+header {
+   background-color:rgb(211, 0, 0);
+   color:white;
+   font-family:Verdana, Geneva, Tahoma, sans-serif;
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   grid-template-rows: 1fr 1fr 1fr;
+   
+}
+.douglas { 
+    grid-row: 0;
+    grid-column:1 ;
+}
+h1 {
+    margin-left : 600px;
+
+}
+p1 {
+    margin-left: 510px;
+    
+}
+p2 {
+    
+    position:relative;
+    align-self: center;
+    
+}
+#prout {
+     margin-bottom: 50px;
+    
+}
+.shaw{
+    grid-column: 0/0;
+    grid-row: 1/1;
+}
+.3640{
+
+}
+header a {
+    
+  display: inline-block;
+  background-color: #ffffff;
+  border-radius: 10px;
+  border: 4px double #f70000;
+  border-color: red;
+  color: #c50000;
+  text-align: center;
+  font-size: 28px;
+  padding: 20px;
+  width: 300px;
+  -webkit-transition: all 0.5s;
+  -moz-transition: all 0.5s;
+  -o-transition: all 0.5s;
+  transition: all 0.5s;
+  cursor: pointer;
+  margin: 5px;
+  margin-left: 62px;
+}

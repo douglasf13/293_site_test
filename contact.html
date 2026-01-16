@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+      <title>Contact</title>
+      <meta chairset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="num sei nao">
+  </head>
+  <body>
+    <form>
+        <h1>Contactez Nous</h1>
+        <p>Utilisez ce formulaire pour commander un itinéraire d'activité complet</p>
+            <label for="nom-id">Nom *</label>
+            <input type="text" id="nom-id" name="nom"><br>
+            <label for="prenom-id">Prénom *</label>
+            <input type="text" id="prenom-id"><br>
+            <label for="adresse-id">Adresse *</label>
+            <input type="text" id="adresse-id"><br>
+            <label for="lieu-id">Lieu *</label>
+            <input type="text" id="lieu-id"><br>
+            <label for="npa-id">N° postale (NPA) *</label>
+            <input type="number" id="npa-id"><br>
+            <div>
+            <p>Votre choix <br></p>
+            <label>Activité </label> <br>
+            <input type="checkbox" name="matérielle[]" value="tour des 4 cols"> Tour des 4 Cols
+            <input type="checkbox" name="matérielle[]" value="drei schwestern"> Drei Schwestern
+            <input type="checkbox" name="matérielle[]" value="visperterminen"> Visperterminen
+            <br><br>
+            Nombre de Personnes *<br>
+            <select name="quantité">
+                <option value="1" selected="selected">1</option>
+                <option value="2" >2</option>
+                <option value="3">3</option>
+            </select><br><br>
+            <label>Moyen de Paiement *</label> <br>
+            <input type="radio" name="payement a la livraison" value="payement a la livraison   +"> Paiement à la livraison
+            <input type="radio" name="carte bancaire" value="carte bancaire"> Carte
+            <input type="radio" name="paypal" value="paypal"> Paypal<br><br>
+            </div>
+            <label>Description</label>
+            <textarea rows="3" id="message-id" name="message"></textarea> <br><br>
+            <input type="checkbox" name="condition[]" value="conditiongenerales"> J'accepte les conditions générales *
+            <br><br>
+            <input type="submit" value="Envoyer">  
+        </div>
+        </form>
+  </body>
