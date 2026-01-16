@@ -3,39 +3,27 @@ header {
    color:white;
    font-family:Verdana, Geneva, Tahoma, sans-serif;
    display: grid;
-   grid-template-columns: 1fr 1fr 1fr;
-   grid-template-rows: 1fr 1fr 1fr;
    
 }
-.douglas { 
-    grid-row: 0;
-    grid-column:1 ;
-}
+
+
 h1 {
-    margin-left : 600px;
+    margin-left : 220px;
 
 }
 p1 {
-    margin-left: 510px;
+    margin-left: 130px;
     
 }
 p2 {
-    
-    position:relative;
-    align-self: center;
-    
+    margin-left: 125px;
 }
 #prout {
      margin-bottom: 50px;
     
 }
-.shaw{
-    grid-column: 0/0;
-    grid-row: 1/1;
-}
-.3640{
 
-}
+
 header a {
     
   display: inline-block;
